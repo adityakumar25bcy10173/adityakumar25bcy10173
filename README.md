@@ -69,15 +69,15 @@ I'm **Aditya**, a Computer Science student who enjoys solving problems, building
 
 ## 🌍 Open Source Contributions
 
-I like digging into unfamiliar codebases, identifying edge cases, fixing bugs, and adding regression tests. My current open-source focus is **Kubeflow Pipelines**.
+I like digging into unfamiliar codebases, identifying edge cases, fixing bugs, and adding regression tests. My open-source contributions include **Kubeflow Pipelines** and **Rizin**.
 
 <p align="center">
   <a href="https://github.com/kubeflow/pipelines"><img src="https://img.shields.io/badge/Kubeflow-Pipelines-0033AD?style=for-the-badge&logo=kubeflow&logoColor=white" alt="Kubeflow Pipelines"/></a>
-  <a href="https://github.com/RocketChat"><img src="https://img.shields.io/badge/Rocket.Chat-FF5454?style=for-the-badge&logo=rocket.chat&logoColor=white" alt="Rocket.Chat"/></a>
+  <a href="https://github.com/rizinorg"><img src="https://img.shields.io/badge/Rizin-Open%20Source-6B4FBB?style=for-the-badge&logo=github&logoColor=white" alt="Rizin organization"/></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/External%20Merged%20PRs-6-238636?style=for-the-badge&logo=github&logoColor=white" alt="Six merged external open-source pull requests"/>
+  <img src="https://img.shields.io/badge/External%20Merged%20PRs-7-238636?style=for-the-badge&logo=github&logoColor=white" alt="Seven merged external open-source pull requests"/>
 </p>
 
 ### Kubeflow Pipelines — 6 merged PRs
@@ -90,6 +90,12 @@ I like digging into unfamiliar codebases, identifying edge cases, fixing bugs, a
 | [#15753](https://github.com/kubeflow/pipelines/pull/15753) | Prevent unintended python3 replacement in subprocess arguments |
 | [#15749](https://github.com/kubeflow/pipelines/pull/15749) | Reject boolean values in Kubernetes task timeout |
 | [#15478](https://github.com/kubeflow/pipelines/pull/15478) | Handle unset inputs in ignore-upstream-failure |
+
+### Rizin — 1 merged PR
+
+| Pull Request | Contribution |
+|:--|:--|
+| [rizin-testbins #336](https://github.com/rizinorg/rizin-testbins/pull/336) | Validate MemoryInfoListStream bounds in MDMP test binaries |
 
 *Only merged contributions to external open-source repositories are counted here; pull requests merged into my own repositories are excluded.*
 
