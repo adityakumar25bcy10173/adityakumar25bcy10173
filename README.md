@@ -69,7 +69,7 @@ I'm **Aditya**, a Computer Science student who enjoys solving problems, building
 
 ## 🌍 Open Source Contributions
 
-I like digging into unfamiliar codebases, identifying edge cases, fixing bugs, and adding regression tests. My open-source contributions include **Kubeflow Pipelines** and **Rizin**.
+I enjoy exploring unfamiliar codebases, identifying edge cases, fixing bugs, and adding regression tests. My merged contributions include **Kubeflow Pipelines** and **Rizin**.
 
 <p align="center">
   <a href="https://github.com/kubeflow/pipelines"><img src="https://img.shields.io/badge/Kubeflow-Pipelines-0033AD?style=for-the-badge&logo=kubeflow&logoColor=white" alt="Kubeflow Pipelines"/></a>
@@ -77,13 +77,15 @@ I like digging into unfamiliar codebases, identifying edge cases, fixing bugs, a
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/External%20Merged%20PRs-7-238636?style=for-the-badge&logo=github&logoColor=white" alt="Seven merged external open-source pull requests"/>
+  <img src="https://img.shields.io/badge/External%20Merged%20PRs-9-238636?style=for-the-badge&logo=github&logoColor=white" alt="Nine merged external open-source pull requests"/>
 </p>
 
-### Kubeflow Pipelines — 6 merged PRs
+### Kubeflow Pipelines — 8 merged PRs
 
 | Pull Request | Contribution |
 |:--|:--|
+| [#16914](https://github.com/kubeflow/pipelines/pull/16914) | Apply optional defaults for null iteration inputs |
+| [#16871](https://github.com/kubeflow/pipelines/pull/16871) | Clean up experiment resource references on deletion |
 | [#16359](https://github.com/kubeflow/pipelines/pull/16359) | Atomically persist pipeline versions as READY |
 | [#16335](https://github.com/kubeflow/pipelines/pull/16335) | Validate PipelineParameterChannel sources using None checks |
 | [#15996](https://github.com/kubeflow/pipelines/pull/15996) | Shell-quote pip index URLs in install commands |
